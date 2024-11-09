@@ -8,7 +8,7 @@ For new developers, we recommend starting with these key resources:
 
 - **[Installation Guide](./Installation-Guide)**: Detailed steps to set up your development environment, including toolchain installation, KOS configuration, and testing.
 - **[Coding Style Guide](./Coding-Style)**: Guidelines on maintaining code consistency and readability when contributing to KOS projects.
-- **[API Reference](https://kos-docs.dreamcast.wiki/index.html)**: Full reference for the KallistiOS API, including functions, structures, and usage examples.
+- **[API Reference](https://kallistiosunchained.github.io/KallistiOS/)**: Full reference for the KallistiOS API, including functions, structures, and usage examples.
 
 ## About KallistiOS
 
