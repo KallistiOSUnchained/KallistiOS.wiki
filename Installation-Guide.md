@@ -73,7 +73,7 @@ sudo chown -R $(id -u):$(id -g) /opt/toolchains/dc
 ```
 ### 2. Clone the KOS Repository
 ```bash
-git clone https://github.com/KallistiOS/KallistiOS.git /opt/toolchains/dc/kos
+git clone https://github.com/KallistiOSUnchained/KallistiOS.git /opt/toolchains/dc/kos
 ```
 ### 3. Customize your `dc-chain` Setup
 - **Enter the dc-chain directory**
@@ -140,7 +140,7 @@ Now KOS is ready.
 
 Clone the kos-ports repository:
 ```bash
-git clone --recursive https://github.com/KallistiOS/kos-ports /opt/toolchains/dc/kos-ports
+git clone --recursive https://github.com/KallistiOSUnchained/kos-ports /opt/toolchains/dc/kos-ports
 ```
 
 Build all the ports:
