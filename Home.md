@@ -20,7 +20,7 @@ KallistiOS (KOS) is a robust, open-source operating system for the Sega Dreamcas
 
 ## Community Support
 
-Join the Dreamcast developer community on the [Simulant Discord](https://discord.gg/AbGmNJ6B) for live support, project discussions, and development tips.
+Join the Dreamcast developer community on the [Simulant Discord](https://discord.gg/vRS6rpz3) for live support, project discussions, and development tips.
 
 ## Contributing
 
