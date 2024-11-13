@@ -1,4 +1,3 @@
-# KallistiOS (KOS) Installation Guide
 
 ## Introduction
 Welcome to the KallistiOS (KOS) installation guide. This guide will help you set up the KOS development environment on your machine, regardless of whether you're using Linux, macOS, or Windows (via WSL).
