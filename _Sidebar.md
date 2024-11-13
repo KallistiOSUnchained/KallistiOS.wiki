@@ -1,11 +1,11 @@
-# Home
-- [Welcome to the KallistiOS Wiki](Home)
+### Home
+- [Welcome](Home)
 - [Installation Guide](Installation-Guide)
 
-# Programming Tutorials
+### Programming Tutorials
 - [File System](File-System)
 - [Streaming Sound](Streaming-Sound)
 
-# Contributors
+### Contributors
 - [Coding Style](Coding-Style)
 - [Contributor Guidelines](Contributor-Guidelines) <!-- Link to a contributors page if you have one -->
