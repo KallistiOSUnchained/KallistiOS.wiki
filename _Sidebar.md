@@ -1,7 +1,7 @@
 ### Home
 - [Welcome](Home)
 - [Installation Guide](Installation-Guide)
-- [Create Selfbootable CD](Installation-Guide)
+- [Create Selfbootable CD](Create-CD)
 
 ### Programming Tutorials
 - [File System](File-System)
