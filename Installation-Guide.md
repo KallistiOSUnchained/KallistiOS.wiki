@@ -23,7 +23,7 @@ Before you can build the toolchain, you'll need to grab some dependencies. We've
     ```
 3. **Install dependencies via Homebrew**:
     ```bash
-    brew install wget gettext texinfo gmp mpfr libmpc libelf jpeg-turbo libpng cmake
+    brew install wget gettext texinfo gmp mpfr libmpc libelf jpeg-turbo libpng cmake meson libisofs
     ```
 
 4. **Important Note**:  
@@ -42,22 +42,22 @@ Before you can build the toolchain, you'll need to grab some dependencies. We've
 ### Debian/Ubuntu-based Linux
 ```bash
 sudo apt-get update
-sudo apt install gawk patch bzip2 tar make libgmp-dev libmpfr-dev libmpc-dev gettext wget libelf-dev texinfo bison flex sed git build-essential diffutils curl libjpeg-dev libpng-dev python3 pkg-config cmake libisofs-dev
+sudo apt install gawk patch bzip2 tar make libgmp-dev libmpfr-dev libmpc-dev gettext wget libelf-dev texinfo bison flex sed git build-essential diffutils curl libjpeg-dev libpng-dev python3 pkg-config cmake libisofs-dev meson
 ```
 
 ### Fedora-based Linux
 ```bash
-sudo dnf install gawk patch bzip2 tar make gmp-devel mpfr-devel libmpc-devel gettext wget elfutils-libelf-devel texinfo bison flex sed git diffutils curl libjpeg-turbo-devel libpng-devel gcc-c++ python3 rubygem-rake
+sudo dnf install gawk patch bzip2 tar make gmp-devel mpfr-devel libmpc-devel gettext wget elfutils-libelf-devel texinfo bison flex sed git diffutils curl libjpeg-turbo-devel libpng-devel gcc-c++ python3 rubygem-rake libisofs-devel meson
 ```
 
 ### Arch-based Linux
 ```bash
-sudo pacman -S --needed gawk patch bzip2 tar make gmp mpfr libmpc gettext wget libelf texinfo bison flex sed git diffutils curl libjpeg-turbo libpng python3 ruby-rake
+sudo pacman -S --needed gawk patch bzip2 tar make gmp mpfr libmpc gettext wget libelf texinfo bison flex sed git diffutils curl libjpeg-turbo libpng python3 ruby-rake libisofs meson
 ```
 
 ### Alpine-based Linux
 ```bash
-sudo apk --update add build-base patch bash texinfo gmp-dev libjpeg-turbo-dev libpng-dev elfutils-dev curl wget python3 git ruby-rake
+sudo apk --update add build-base patch bash texinfo gmp-dev libjpeg-turbo-dev libpng-dev elfutils-dev curl wget python3 git ruby-rake libisofs meson
 ```
 
 ## Steps for All Platforms
