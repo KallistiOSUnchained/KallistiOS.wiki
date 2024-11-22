@@ -9,6 +9,7 @@
 * Added PVR DMA (separate from TA DMA).
 * Added Raylib examples and Raytris.
 * Added mkdcdisc to utils to generate .CDI images.
+* Added biosfont support to NAOMI.
 * Repo now hosts its own Documentation and Wiki.
 
 # Workflow Improvements #
