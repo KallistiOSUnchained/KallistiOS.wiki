@@ -6,6 +6,7 @@
 
 # New Features #
 
+* STDIN support for dcload-ip/dcload-serial 1.0.6+.
 * Added PVR DMA (separate from TA DMA).
 * Added Raylib examples and Raytris.
 * Added mkdcdisc to utils to generate .CDI images.
