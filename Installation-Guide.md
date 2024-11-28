@@ -122,7 +122,7 @@ The default settings should work fine for most users, but if you’re an advance
 > Every time you open a new terminal or before compiling, **you must load the environment settings** by running:
 >
 > ```bash
-> source /opt/toolchains/dc/kos/environ.sh
+> source /opt/toolchains/dc/kos/environ.sh.master
 > ```  
 > If you skip this step, the build may fail or KOS might not compile correctly.
 
