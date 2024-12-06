@@ -1,6 +1,3 @@
-
-# dc-toolchain
-
 The `dc-toolchain` Docker image provides a pre-configured environment for **Sega Dreamcast** development, including all necessary toolchains to build software for the console.
 
 ## Included Toolchains
