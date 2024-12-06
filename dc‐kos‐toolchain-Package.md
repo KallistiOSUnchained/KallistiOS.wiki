@@ -1,6 +1,3 @@
-
-# dc-kos-toolchain
-
 The `dc-kos-toolchain` Docker image is a comprehensive development environment for **Sega Dreamcast**, pre-configured with toolchains and KallistiOS (KOS) to streamline Dreamcast software development.
 
 ## Included Components
