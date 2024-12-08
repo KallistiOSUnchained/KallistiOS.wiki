@@ -16,14 +16,14 @@ The image includes:
 
 ## Usage
 
-The `dc-kos-toolchain` image simplifies building Dreamcast applications with KallistiOS. The following example demonstrates how to use the image:
+The `dc-kos-toolchain` image simplifies building Dreamcast applications with KallistiOS. The following examples demonstrate how to use the image in various scenarios.
 
-### Example: Building a Dreamcast Application
-To compile your Dreamcast application using KOS:
+### Example 1: Building a Dreamcast Application (Single Command)
+Building a Dreamcast application using KOS and a Makefile:
 ```bash
 docker run --rm \
-  -v $(path/to/your-project):/opt/toolchains/dc/your-project \
-  -w /opt/toolchains/dc/your-project \
+  -v $(path/to/your-project):/project \
+  -w /project \
   ghcr.io/kallistiosunchained/dc-kos-toolchain:$(toolchain-tag) \
   make
 ```
@@ -35,6 +35,36 @@ docker run --rm \
 - `ghcr.io/kallistiosunchained/dc-kos-toolchain:$(toolchain-tag)`: Specifies the Docker image and tag to use. Replace `$(toolchain-tag)` with the appropriate version (e.g., `latest`, `13.3-legacy`).
 - `make`: Builds the specified project.
 
+
+### Example 2: Running Multiple Commands
+To execute multiple commands (e.g., creating a build directory, running kos-cmake, and then compiling), you can chain the commands:
+```bash
+docker run --rm \
+  -v $(pwd):/bloom \
+  -w /bloom \
+  ghcr.io/kallistiosunchained/dc-kos-toolchain:$(toolchain-tag) \
+  /bin/bash -c "mkdir -p build && cd build && kos-cmake .. && make"
+```
+
+**Explanation**:
+- `/bin/bash -c "..."`: Invokes a Bash shell to interpret the multiple commands passed as a string. This allows for chaining commands like mkdir -p build && cd build && kos-cmake .. && make.
+
+### Example 3: Interactive Shell
+To work interactively within the container:
+```bash
+docker run --rm --it \
+  -v $(pwd):/bloom \
+  -w /bloom \
+  ghcr.io/kallistiosunchained/dc-kos-toolchain:$(toolchain-tag)
+```
+
+Once inside the container, you can run commands like:
+```bash
+  mkdir -p build
+  cd build
+  kos-cmake ..
+  make
+```
 ---
 
 ## toolchain-tag
