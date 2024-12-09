@@ -53,8 +53,8 @@ docker run --rm \
 To work interactively within the container:
 ```bash
 docker run --rm --it \
-  -v $(pwd):/bloom \
-  -w /bloom \
+  -v $(pwd):/project \
+  -w /project \
   ghcr.io/kallistiosunchained/dc-kos-toolchain:$(toolchain-tag)
 ```
 
