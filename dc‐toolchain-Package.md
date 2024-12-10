@@ -23,7 +23,7 @@ docker run --rm \
   -v $(path/to/kos):/opt/toolchains/dc/kos \
   -w /opt/toolchains/dc/kos \
   ghcr.io/kallistiosunchained/dc-toolchain:$(toolchain-tag) \
-  "source environ.sh.master && make"
+  /bin/bash -c "source environ.sh.master && make"
 ```
 
 **Explanation of Flags and Arguments**:
@@ -31,7 +31,7 @@ docker run --rm \
 - `-v $(path/to/kos):/opt/toolchains/dc/kos`: Mount your KallistiOS source directory (`path/to/kos`) into the container.
 - `-w /opt/toolchains/dc/kos`: Set the working directory inside the container to `/opt/toolchains/dc/kos`.
 - `ghcr.io/kallistiosunchained/dc-toolchain:$(toolchain-tag)`: Specify the Docker image and tag to use. Replace `$(toolchain-tag)` with the appropriate version (e.g., `latest`, `13.3-legacy`).
-- `source environ.sh.master && make`: Source the KOS environment script and build everything.
+- `/bin/bash -c "source environ.sh.master && make"`: Source the KOS environment script and build everything.
 
 ---
 
