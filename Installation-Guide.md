@@ -154,7 +154,7 @@ It's perfectly fine if a couple of ports fail to build—this is expected in som
 
 Go to the examples directory:
 ```bash
-cd /opt/toolchains/dc/kos/examples/dreamcast
+cd /opt/toolchains/dc/kos/examples
 ```
 
 Build the example programs:
