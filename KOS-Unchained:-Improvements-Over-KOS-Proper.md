@@ -6,7 +6,7 @@
 
 # New Features #
 
-* Added GPROF (-pg flag) support.
+* Added GPROF (-pg flag) support for profiling.
 * STDIN support for dcload-ip/dcload-serial 1.0.6+.
 * Added mkdcdisc to utils to generate .CDI images.
 * Added biosfont support to NAOMI.
